@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav"
+    app:startDestination="@id/frmPrincipal">
+
+    <fragment
+        android:id="@+id/frmPrincipal"
+        android:name="com.itsoeh.zlabimael.tap4amenu.FrmPrincipal"
+        android:label="fragment_frm_principal"
+        tools:layout="@layout/fragment_frm_principal">
+        <action
+            android:id="@+id/action_frmPrincipal_to_frmMenu"
+            app:destination="@id/frmMenu" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/frmMenu"
+        android:name="com.itsoeh.zlabimael.tap4amenu.FrmMenu"
+        android:label="fragment_frm_menu"
+        tools:layout="@layout/fragment_frm_menu">
+        <action android:id="@+id/action_frmMenu_to_frmHamburguesas"
+            app:destination="@id/frmHamburguesas" />
+        <action android:id="@+id/action_frmMenu_to_frmAlitas"
+            app:destination="@id/frmAlitas" />
+        <action android:id="@+id/action_frmMenu_to_frmBebidas"
+            app:destination="@id/frmBebidas" />
+        <action android:id="@+id/action_frmMenu_to_frmPostres"
+            app:destination="@id/frmPostres" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/frmHamburguesas"
+        android:name="com.itsoeh.zlabimael.tap4amenu.FrmHamburguesas"
+        android:label="fragment_frm_hamburguesas"
+        tools:layout="@layout/fragment_frm_hamburguesas">
+        <action android:id="@+id/action_frmHamburguesas_to_frmMenu"
+            app:destination="@id/frmMenu" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/frmAlitas"
+        android:name="com.itsoeh.zlabimael.tap4amenu.FrmAlitas"
+        android:label="fragment_frm_alitas"
+        tools:layout="@layout/fragment_frm_alitas">
+        <action android:id="@+id/action_frmAlitas_to_frmMenu"
+            app:destination="@id/frmMenu" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/frmBebidas"
+        android:name="com.itsoeh.zlabimael.tap4amenu.FrmBebidas"
+        android:label="fragment_frm_bebidas"
+        tools:layout="@layout/fragment_frm_bebidas">
+        <action android:id="@+id/action_frmBebidas_to_frmMenu"
+            app:destination="@id/frmMenu" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/frmPostres"
+        android:name="com.itsoeh.zlabimael.tap4amenu.FrmPostres"
+        android:label="fragment_frm_postres"
+        tools:layout="@layout/fragment_frm_postres">
+        <action android:id="@+id/action_frmPostres_to_frmMenu"
+            app:destination="@id/frmMenu" />
+    </fragment>
+
+</navigation>

@@ -1,0 +1,9 @@
+<resources>
+
+    <style name="Theme.Tap4AMenu" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/rojo_principal</item>
+        <item name="colorPrimaryVariant">@color/rojo_oscuro</item>
+        <item name="colorOnPrimary">@color/blanco</item>
+        <item name="android:windowBackground">@color/negro_fondo</item>
+    </style>
+</resources>

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/img_fondo"
+        android:scaleType="centerCrop"/>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#E0000000"/>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <TextView
+            android:id="@+id/txtTituloMenu"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="¿Qué vas a ordenar?"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="@color/blanco"
+            android:layout_marginTop="50dp"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <View
+            android:id="@+id/lineaMenu"
+            android:layout_width="60dp"
+            android:layout_height="4dp"
+            android:background="@color/amarillo_mostaza"
+            android:layout_marginTop="8dp"
+            app:layout_constraintTop_toBottomOf="@id/txtTituloMenu"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <Button android:id="@+id/btnHamburguesas"
+            android:layout_width="0dp" android:layout_height="64dp"
+            android:text="🍔  Hamburguesas"
+            android:textSize="17sp" android:textStyle="bold" android:textColor="@color/blanco"
+            android:backgroundTint="@color/rojo_principal"
+            android:layout_marginTop="36dp" android:layout_marginStart="28dp" android:layout_marginEnd="28dp"
+            app:layout_constraintTop_toBottomOf="@id/lineaMenu"
+            app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent"/>
+
+        <Button android:id="@+id/btnAlitas"
+            android:layout_width="0dp" android:layout_height="64dp"
+            android:text="🍗  Alitas"
+            android:textSize="17sp" android:textStyle="bold" android:textColor="@color/negro_fondo"
+            android:backgroundTint="@color/amarillo_mostaza"
+            android:layout_marginTop="14dp" android:layout_marginStart="28dp" android:layout_marginEnd="28dp"
+            app:layout_constraintTop_toBottomOf="@id/btnHamburguesas"
+            app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent"/>
+
+        <Button android:id="@+id/btnBebidas"
+            android:layout_width="0dp" android:layout_height="64dp"
+            android:text="🥤  Bebidas"
+            android:textSize="17sp" android:textStyle="bold" android:textColor="@color/blanco"
+            android:backgroundTint="@color/gris_medio"
+            android:layout_marginTop="14dp" android:layout_marginStart="28dp" android:layout_marginEnd="28dp"
+            app:layout_constraintTop_toBottomOf="@id/btnAlitas"
+            app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent"/>
+
+        <Button android:id="@+id/btnPostres"
+            android:layout_width="0dp" android:layout_height="64dp"
+            android:text="🍰  Postres"
+            android:textSize="17sp" android:textStyle="bold" android:textColor="@color/blanco"
+            android:backgroundTint="@color/rojo_oscuro"
+            android:layout_marginTop="14dp" android:layout_marginStart="28dp" android:layout_marginEnd="28dp"
+            app:layout_constraintTop_toBottomOf="@id/btnBebidas"
+            app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>

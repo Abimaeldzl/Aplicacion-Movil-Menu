@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="rojo_principal">#D32F2F</color>
+    <color name="rojo_oscuro">#B71C1C</color>
+    <color name="rojo_claro">#EF5350</color>
+    <color name="amarillo_mostaza">#FFA000</color>
+    <color name="amarillo_claro">#FFD54F</color>
+    <color name="negro_fondo">#121212</color>
+    <color name="gris_oscuro">#1E1E1E</color>
+    <color name="gris_medio">#2A2A2A</color>
+    <color name="gris_borde">#3A3A3A</color>
+    <color name="blanco">#FFFFFF</color>
+    <color name="blanco_hueso">#F5F5F5</color>
+    <color name="texto_secundario">#BDBDBD</color>
+</resources>

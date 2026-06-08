@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BurgerWings</string>
+    <string name="bienvenido">¡Bienvenido a BurgerWings!</string>
+    <string name="slogan">Las mejores hamburguesas y alitas de la ciudad</string>
+    <string name="ver_menu">VER MENÚ</string>
+    <string name="menu_titulo">Nuestro Menú</string>
+    <string name="hamburguesas">🍔 Hamburguesas</string>
+    <string name="alitas">🍗 Alitas</string>
+    <string name="bebidas">🥤 Bebidas</string>
+    <string name="postres">🍰 Postres</string>
+    <string name="regresar">← Regresar al Menú</string>
+    <string name="precio">$</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>
